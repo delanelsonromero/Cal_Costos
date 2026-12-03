@@ -1,0 +1,6 @@
+{
+  "name": "Costos Pro",
+  "description": "Calculadora profesional de costos de producción, precios, catálogo y fichas PDF para MR Confecciones y emprendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

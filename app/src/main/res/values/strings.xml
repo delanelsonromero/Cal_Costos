@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Costos Pro</string>
+    <string name="brand_visible_title">CALCULADORA DE COSTOS PRO</string>
+    <string name="default_business_name">MR Confecciones</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_product_calc">Costos</string>
+    <string name="nav_products">Productos</string>
+    <string name="nav_reports">Informes</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="action_print_pdf">IMPRIMIR / PDF</string>
+    <string name="error_negative_value">No se permiten valores negativos.</string>
+    <string name="error_zero_divisor">Debe ser mayor a cero para calcular.</string>
+    <string name="error_empty_product_name">Ingresá el nombre del producto antes de guardar.</string>
+</resources>
